@@ -19,7 +19,7 @@ public class EnemiesSearchState: BaseStateEnemies {
 
     }
 
-    public void foundPlayer(EnemiesStateManager enemy){    
+    public virtual void foundPlayer(EnemiesStateManager enemy){    
         //enemy.transform.position = Vector3.MoveTowards(enemy.transform.position, enemy.target.transform.position,enemy.baseSpeed *Time.deltaTime);    
         enemy.SwitchState(enemy.moveState);
     }
