@@ -7670,11 +7670,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
---- !u!4 &341439044 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 1787756027, guid: e737239d61318644fb0faaa726769c19, type: 3}
-  m_PrefabInstance: {fileID: 1769297539}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &426358076
 GameObject:
   m_ObjectHideFlags: 0
@@ -7850,11 +7845,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7098407453755814114, guid: e7112c1aaabb5bc4ca29d0a517fafe52, type: 3}
       propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7098407453755814114, guid: e7112c1aaabb5bc4ca29d0a517fafe52, type: 3}
-      propertyPath: m_TagString
-      value: Enemy
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: e7112c1aaabb5bc4ca29d0a517fafe52, type: 3}
@@ -101804,17 +101795,6 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 1564534035393193595, guid: b1edada075ae79c46a268af98cf656d0, type: 3}
   m_PrefabInstance: {fileID: 1564534034708871750}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &737562087 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8502713041653447780, guid: f74a36ccb030c1c4eb12d8f4bbb65402, type: 3}
-  m_PrefabInstance: {fileID: 1989262117069943270}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3a3eb0f642634a24fb94525ca037948a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &761647653
 GameObject:
   m_ObjectHideFlags: 0
@@ -107173,24 +107153,6 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
---- !u!1 &992919251 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 992919251, guid: f74a36ccb030c1c4eb12d8f4bbb65402, type: 3}
-  m_PrefabInstance: {fileID: 1989262117069943270}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &992919254
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 992919251}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b2bfddacc2841d24880bb72bbbf2b8f4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  player: {fileID: 737562087}
 --- !u!1 &1102410612
 GameObject:
   m_ObjectHideFlags: 0
@@ -234153,10 +234115,6 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 5311517204098917303, guid: cf845b3b798b94f4892c4fa289ce1d3b, type: 3}
-      propertyPath: m_IsTrigger
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 8090540615154657920, guid: cf845b3b798b94f4892c4fa289ce1d3b, type: 3}
       propertyPath: m_RootOrder
       value: 9
@@ -234205,10 +234163,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Deformed Person
       objectReference: {fileID: 0}
-    - target: {fileID: 8666961650123647467, guid: cf845b3b798b94f4892c4fa289ce1d3b, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: cf845b3b798b94f4892c4fa289ce1d3b, type: 3}
 --- !u!1001 &1769297539
@@ -234221,14 +234175,6 @@ PrefabInstance:
     - target: {fileID: 5199675479302311704, guid: e737239d61318644fb0faaa726769c19, type: 3}
       propertyPath: m_Name
       value: Deformed
-      objectReference: {fileID: 0}
-    - target: {fileID: 5199675479302311704, guid: e737239d61318644fb0faaa726769c19, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5199675479302311704, guid: e737239d61318644fb0faaa726769c19, type: 3}
-      propertyPath: m_TagString
-      value: Enemy
       objectReference: {fileID: 0}
     - target: {fileID: 6822719788004892926, guid: e737239d61318644fb0faaa726769c19, type: 3}
       propertyPath: m_RootOrder
@@ -234274,14 +234220,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 8943185501995500129, guid: e737239d61318644fb0faaa726769c19, type: 3}
-      propertyPath: Projectile
-      value: 
-      objectReference: {fileID: 5737861312730213513, guid: bcf8cfde60b97a84391bcc5e4820d0ea, type: 3}
-    - target: {fileID: 8943185501995500129, guid: e737239d61318644fb0faaa726769c19, type: 3}
-      propertyPath: shootOrigin
-      value: 
-      objectReference: {fileID: 341439044}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: e737239d61318644fb0faaa726769c19, type: 3}
 --- !u!1 &1859406591
@@ -356937,22 +356875,6 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 791994013, guid: f74a36ccb030c1c4eb12d8f4bbb65402, type: 3}
-      propertyPath: m_IsTrigger
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 992919251, guid: f74a36ccb030c1c4eb12d8f4bbb65402, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 992919251, guid: f74a36ccb030c1c4eb12d8f4bbb65402, type: 3}
-      propertyPath: m_TagString
-      value: Player
-      objectReference: {fileID: 0}
-    - target: {fileID: 992919253, guid: f74a36ccb030c1c4eb12d8f4bbb65402, type: 3}
-      propertyPath: m_IsTrigger
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 1989262117353386313, guid: f74a36ccb030c1c4eb12d8f4bbb65402, type: 3}
       propertyPath: m_Name
       value: Player
