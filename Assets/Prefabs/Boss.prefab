@@ -136,7 +136,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   target: {fileID: 1989262117353386324, guid: f74a36ccb030c1c4eb12d8f4bbb65402, type: 3}
   bullet: {fileID: 7267649858574202362, guid: f7d32df8a99c396428678982f60c751a, type: 3}
+  trackingBullet: {fileID: 2771463670074540107, guid: edb3490b8ed677244ba3722be7cb6f04, type: 3}
+  normalBullet: {fileID: 5114576443552258949, guid: 4b4c28ccfade4f140922b277c34656c4, type: 3}
+  instanceOfTrackingBullet: {fileID: 0}
+  instanceOfNormalBullet: {fileID: 0}
   bulletProperties: {fileID: 0}
+  trackingBulletProperties: {fileID: 0}
+  normalBulletProperties: {fileID: 0}
   baseSpeed: 8
   spriteRenderer: {fileID: 6496007986220759110}
   shadowSprite: {fileID: 21300000, guid: de35a1b081188e9468159cd382772f3d, type: 3}
@@ -152,3 +158,5 @@ MonoBehaviour:
   timerForAttacks: 0
   flySpeed: 7
   searchSpeed: 4
+  startDelayDashAttack: 0
+  delayToDashAttack: 0
