@@ -134,6 +134,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Plate (8)
       objectReference: {fileID: 0}
+    - target: {fileID: 517611193270027074, guid: ad8b31e1854d267479925067bf7cdaf3, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 3055000182126841181, guid: ad8b31e1854d267479925067bf7cdaf3, type: 3}
       propertyPath: m_RootOrder
       value: 8
@@ -196,6 +200,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Plate (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 517611193270027074, guid: ad8b31e1854d267479925067bf7cdaf3, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 3055000182126841181, guid: ad8b31e1854d267479925067bf7cdaf3, type: 3}
       propertyPath: m_RootOrder
       value: 2
@@ -254,6 +262,14 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 1768128348}
     m_Modifications:
+    - target: {fileID: 2005883872, guid: e737239d61318644fb0faaa726769c19, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2005883872, guid: e737239d61318644fb0faaa726769c19, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5199675479302311704, guid: e737239d61318644fb0faaa726769c19, type: 3}
       propertyPath: m_Name
       value: Deformed (6)
@@ -316,6 +332,14 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 1768128348}
     m_Modifications:
+    - target: {fileID: 2005883872, guid: e737239d61318644fb0faaa726769c19, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2005883872, guid: e737239d61318644fb0faaa726769c19, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5199675479302311704, guid: e737239d61318644fb0faaa726769c19, type: 3}
       propertyPath: m_Name
       value: Deformed (5)
@@ -382,6 +406,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Plate (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 517611193270027074, guid: ad8b31e1854d267479925067bf7cdaf3, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 3055000182126841181, guid: ad8b31e1854d267479925067bf7cdaf3, type: 3}
       propertyPath: m_RootOrder
       value: 5
@@ -445,7 +473,7 @@ GameObject:
   - component: {fileID: 204837042}
   - component: {fileID: 204837041}
   - component: {fileID: 204837043}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Tree 1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -305655,7 +305683,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 252390478}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Interactive
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -305692,6 +305720,14 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 1768128348}
     m_Modifications:
+    - target: {fileID: 2005883872, guid: e737239d61318644fb0faaa726769c19, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2005883872, guid: e737239d61318644fb0faaa726769c19, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5199675479302311704, guid: e737239d61318644fb0faaa726769c19, type: 3}
       propertyPath: m_Name
       value: Deformed (3)
@@ -305754,6 +305790,14 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 1768128348}
     m_Modifications:
+    - target: {fileID: 2005883872, guid: e737239d61318644fb0faaa726769c19, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2005883872, guid: e737239d61318644fb0faaa726769c19, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5199675479302311704, guid: e737239d61318644fb0faaa726769c19, type: 3}
       propertyPath: m_Name
       value: Deformed (2)
@@ -305877,6 +305921,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Plate (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 517611193270027074, guid: ad8b31e1854d267479925067bf7cdaf3, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 3055000182126841181, guid: ad8b31e1854d267479925067bf7cdaf3, type: 3}
       propertyPath: m_RootOrder
       value: 4
@@ -305935,6 +305983,14 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 1768128348}
     m_Modifications:
+    - target: {fileID: 2005883872, guid: e737239d61318644fb0faaa726769c19, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2005883872, guid: e737239d61318644fb0faaa726769c19, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5199675479302311704, guid: e737239d61318644fb0faaa726769c19, type: 3}
       propertyPath: m_Name
       value: Deformed (7)
@@ -306059,9 +306115,13 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 992919251, guid: f74a36ccb030c1c4eb12d8f4bbb65402, type: 3}
+      propertyPath: m_TagString
+      value: Player
+      objectReference: {fileID: 0}
     - target: {fileID: 1989262117353386313, guid: f74a36ccb030c1c4eb12d8f4bbb65402, type: 3}
       propertyPath: m_Name
-      value: Player 1
+      value: Player
       objectReference: {fileID: 0}
     - target: {fileID: 1989262117353386324, guid: f74a36ccb030c1c4eb12d8f4bbb65402, type: 3}
       propertyPath: m_RootOrder
@@ -306129,6 +306189,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Plate (6)
       objectReference: {fileID: 0}
+    - target: {fileID: 517611193270027074, guid: ad8b31e1854d267479925067bf7cdaf3, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 3055000182126841181, guid: ad8b31e1854d267479925067bf7cdaf3, type: 3}
       propertyPath: m_RootOrder
       value: 6
@@ -306191,6 +306255,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Plate (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 517611193270027074, guid: ad8b31e1854d267479925067bf7cdaf3, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 3055000182126841181, guid: ad8b31e1854d267479925067bf7cdaf3, type: 3}
       propertyPath: m_RootOrder
       value: 3
@@ -306252,6 +306320,10 @@ PrefabInstance:
     - target: {fileID: 517611193270027074, guid: ad8b31e1854d267479925067bf7cdaf3, type: 3}
       propertyPath: m_Name
       value: Plate (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 517611193270027074, guid: ad8b31e1854d267479925067bf7cdaf3, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 3055000182126841181, guid: ad8b31e1854d267479925067bf7cdaf3, type: 3}
       propertyPath: m_RootOrder
@@ -306496,7 +306568,7 @@ GameObject:
   - component: {fileID: 581350973}
   - component: {fileID: 581350972}
   - component: {fileID: 581350974}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Grass
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -703776,6 +703848,14 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 1768128348}
     m_Modifications:
+    - target: {fileID: 2005883872, guid: e737239d61318644fb0faaa726769c19, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2005883872, guid: e737239d61318644fb0faaa726769c19, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5199675479302311704, guid: e737239d61318644fb0faaa726769c19, type: 3}
       propertyPath: m_Name
       value: Deformed
@@ -703942,9 +704022,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 684303717}
-  m_Layer: 0
+  m_Layer: 2
   m_Name: Enemies
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -703972,6 +704052,14 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 1768128348}
     m_Modifications:
+    - target: {fileID: 2005883872, guid: e737239d61318644fb0faaa726769c19, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2005883872, guid: e737239d61318644fb0faaa726769c19, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5199675479302311704, guid: e737239d61318644fb0faaa726769c19, type: 3}
       propertyPath: m_Name
       value: Deformed (8)
@@ -704037,6 +704125,10 @@ PrefabInstance:
     - target: {fileID: 517611193270027074, guid: ad8b31e1854d267479925067bf7cdaf3, type: 3}
       propertyPath: m_Name
       value: Plate (7)
+      objectReference: {fileID: 0}
+    - target: {fileID: 517611193270027074, guid: ad8b31e1854d267479925067bf7cdaf3, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 3055000182126841181, guid: ad8b31e1854d267479925067bf7cdaf3, type: 3}
       propertyPath: m_RootOrder
@@ -704226,7 +704318,7 @@ GameObject:
   m_Component:
   - component: {fileID: 881624185}
   - component: {fileID: 881624184}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Grid
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -704281,7 +704373,7 @@ GameObject:
   - component: {fileID: 902326582}
   - component: {fileID: 902326581}
   - component: {fileID: 902326586}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Collider
   m_TagString: Collider
   m_Icon: {fileID: 0}
@@ -719931,7 +720023,7 @@ GameObject:
   - component: {fileID: 912773886}
   - component: {fileID: 912773885}
   - component: {fileID: 912773887}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: world barriers
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -720069,7 +720161,7 @@ GameObject:
   - component: {fileID: 1058791208}
   - component: {fileID: 1058791207}
   - component: {fileID: 1058791212}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: WaterCollider
   m_TagString: Water
   m_Icon: {fileID: 0}
@@ -726794,6 +726886,14 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 1768128348}
     m_Modifications:
+    - target: {fileID: 2005883872, guid: e737239d61318644fb0faaa726769c19, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2005883872, guid: e737239d61318644fb0faaa726769c19, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5199675479302311704, guid: e737239d61318644fb0faaa726769c19, type: 3}
       propertyPath: m_Name
       value: Deformed (1)
@@ -726861,6 +726961,14 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 1768128348}
     m_Modifications:
+    - target: {fileID: 2005883872, guid: e737239d61318644fb0faaa726769c19, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2005883872, guid: e737239d61318644fb0faaa726769c19, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5199675479302311704, guid: e737239d61318644fb0faaa726769c19, type: 3}
       propertyPath: m_Name
       value: Deformed (4)
@@ -726931,7 +727039,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1456807295}
   - component: {fileID: 1456807296}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Colliders
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -727039,7 +727147,7 @@ GameObject:
   - component: {fileID: 1589116247}
   - component: {fileID: 1589116246}
   - component: {fileID: 1589116248}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Water
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -743655,7 +743763,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1611923408}
-  m_Layer: 0
+  m_Layer: 2
   m_Name: Enemies 2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -743697,9 +743805,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1768128348}
-  m_Layer: 0
+  m_Layer: 2
   m_Name: enemy 1
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -743868,11 +743976,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8090540615154657920, guid: cf845b3b798b94f4892c4fa289ce1d3b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -2.4776525
+      value: 3.7
       objectReference: {fileID: 0}
     - target: {fileID: 8090540615154657920, guid: cf845b3b798b94f4892c4fa289ce1d3b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 34.18091
+      value: 29.62
       objectReference: {fileID: 0}
     - target: {fileID: 8090540615154657920, guid: cf845b3b798b94f4892c4fa289ce1d3b, type: 3}
       propertyPath: m_LocalPosition.z
@@ -743935,7 +744043,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &2080139063
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -744094,7 +744202,7 @@ GameObject:
   - component: {fileID: 2143981051}
   - component: {fileID: 2143981050}
   - component: {fileID: 2143981052}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Tree 2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -813371,6 +813479,10 @@ PrefabInstance:
     - target: {fileID: 517611193270027074, guid: ad8b31e1854d267479925067bf7cdaf3, type: 3}
       propertyPath: m_Name
       value: Plate
+      objectReference: {fileID: 0}
+    - target: {fileID: 517611193270027074, guid: ad8b31e1854d267479925067bf7cdaf3, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 3055000182126841181, guid: ad8b31e1854d267479925067bf7cdaf3, type: 3}
       propertyPath: m_RootOrder
