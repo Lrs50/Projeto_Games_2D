@@ -7803,10 +7803,6 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 1608840868, guid: e7112c1aaabb5bc4ca29d0a517fafe52, type: 3}
-      propertyPath: m_Camera
-      value: 
-      objectReference: {fileID: 426358078}
     - target: {fileID: 339330679915613934, guid: e7112c1aaabb5bc4ca29d0a517fafe52, type: 3}
       propertyPath: m_RootOrder
       value: 10
@@ -7851,13 +7847,13 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3906444240320812720, guid: e7112c1aaabb5bc4ca29d0a517fafe52, type: 3}
+      propertyPath: m_Speed
+      value: 4
+      objectReference: {fileID: 0}
     - target: {fileID: 7098407453755814114, guid: e7112c1aaabb5bc4ca29d0a517fafe52, type: 3}
       propertyPath: m_Name
       value: Sheep
-      objectReference: {fileID: 0}
-    - target: {fileID: 7098407453755814114, guid: e7112c1aaabb5bc4ca29d0a517fafe52, type: 3}
-      propertyPath: m_IsActive
-      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: e7112c1aaabb5bc4ca29d0a517fafe52, type: 3}
@@ -234186,10 +234182,6 @@ PrefabInstance:
     - target: {fileID: 8666961650123647467, guid: cf845b3b798b94f4892c4fa289ce1d3b, type: 3}
       propertyPath: m_Name
       value: Deformed Person
-      objectReference: {fileID: 0}
-    - target: {fileID: 8666961650123647467, guid: cf845b3b798b94f4892c4fa289ce1d3b, type: 3}
-      propertyPath: m_IsActive
-      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: cf845b3b798b94f4892c4fa289ce1d3b, type: 3}
