@@ -7803,10 +7803,6 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 1608840868, guid: e7112c1aaabb5bc4ca29d0a517fafe52, type: 3}
-      propertyPath: m_Camera
-      value: 
-      objectReference: {fileID: 426358078}
     - target: {fileID: 339330679915613934, guid: e7112c1aaabb5bc4ca29d0a517fafe52, type: 3}
       propertyPath: m_RootOrder
       value: 10
@@ -234215,6 +234211,10 @@ PrefabInstance:
     - target: {fileID: 5199675479302311704, guid: e737239d61318644fb0faaa726769c19, type: 3}
       propertyPath: m_Name
       value: Deformed
+      objectReference: {fileID: 0}
+    - target: {fileID: 5199675479302311704, guid: e737239d61318644fb0faaa726769c19, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6822719788004892926, guid: e737239d61318644fb0faaa726769c19, type: 3}
       propertyPath: m_RootOrder
