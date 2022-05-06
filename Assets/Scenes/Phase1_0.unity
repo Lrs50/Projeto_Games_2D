@@ -307929,11 +307929,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3055000182126841181, guid: ad8b31e1854d267479925067bf7cdaf3, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 149.15
+      value: 148.95
       objectReference: {fileID: 0}
     - target: {fileID: 3055000182126841181, guid: ad8b31e1854d267479925067bf7cdaf3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -39.05
+      value: -38.69
       objectReference: {fileID: 0}
     - target: {fileID: 3055000182126841181, guid: ad8b31e1854d267479925067bf7cdaf3, type: 3}
       propertyPath: m_LocalPosition.z
@@ -307966,6 +307966,26 @@ PrefabInstance:
     - target: {fileID: 3055000182126841181, guid: ad8b31e1854d267479925067bf7cdaf3, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3771529976493757724, guid: ad8b31e1854d267479925067bf7cdaf3, type: 3}
+      propertyPath: m_Size.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3771529976493757724, guid: ad8b31e1854d267479925067bf7cdaf3, type: 3}
+      propertyPath: m_Size.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3771529976493757724, guid: ad8b31e1854d267479925067bf7cdaf3, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 57af60e88100e884f92bfd0bfabcf557, type: 3}
+    - target: {fileID: 3771529976493757724, guid: ad8b31e1854d267479925067bf7cdaf3, type: 3}
+      propertyPath: m_SortingOrder
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3771529976493757724, guid: ad8b31e1854d267479925067bf7cdaf3, type: 3}
+      propertyPath: m_WasSpriteAssigned
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: ad8b31e1854d267479925067bf7cdaf3, type: 3}
