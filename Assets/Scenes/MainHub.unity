@@ -102458,11 +102458,6 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
---- !u!1 &726277180 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 4473812115114774859, guid: da1c4a6df32c49647b4cbfa83ffd6193, type: 3}
-  m_PrefabInstance: {fileID: 4473812115530665335}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &751768038
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -102546,7 +102541,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!50 &761647654
 Rigidbody2D:
   serializedVersion: 4
@@ -102706,6 +102701,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d4602a131b1ee0c4fa6d000f0a5bfbd2, type: 3}
+--- !u!1 &887180012 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8286783969497501912, guid: da1c4a6df32c49647b4cbfa83ffd6193, type: 3}
+  m_PrefabInstance: {fileID: 4473812115530665335}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &914289506
 GameObject:
   m_ObjectHideFlags: 0
@@ -363157,7 +363157,7 @@ PrefabInstance:
     - target: {fileID: 8502713041653447780, guid: f74a36ccb030c1c4eb12d8f4bbb65402, type: 3}
       propertyPath: playerUI
       value: 
-      objectReference: {fileID: 726277180}
+      objectReference: {fileID: 887180012}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f74a36ccb030c1c4eb12d8f4bbb65402, type: 3}
 --- !u!1 &2855271985789272942 stripped
@@ -363404,6 +363404,22 @@ PrefabInstance:
     - target: {fileID: 4473812115260806297, guid: da1c4a6df32c49647b4cbfa83ffd6193, type: 3}
       propertyPath: m_Name
       value: Canvas UI
+      objectReference: {fileID: 0}
+    - target: {fileID: 6246693455746659931, guid: da1c4a6df32c49647b4cbfa83ffd6193, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6246693455746659931, guid: da1c4a6df32c49647b4cbfa83ffd6193, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6246693455746659931, guid: da1c4a6df32c49647b4cbfa83ffd6193, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6246693455746659931, guid: da1c4a6df32c49647b4cbfa83ffd6193, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: da1c4a6df32c49647b4cbfa83ffd6193, type: 3}
