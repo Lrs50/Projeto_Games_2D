@@ -307573,7 +307573,7 @@ GameObject:
   m_Component:
   - component: {fileID: 476366144}
   m_Layer: 8
-  m_Name: Enemy Barriers
+  m_Name: EnemyBarriers
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -757839,7 +757839,7 @@ GameObject:
   - component: {fileID: 2067265834}
   - component: {fileID: 2067265833}
   m_Layer: 0
-  m_Name: Door 2
+  m_Name: Door
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
