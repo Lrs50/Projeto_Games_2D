@@ -7611,6 +7611,7 @@ GameObject:
   - component: {fileID: 426358078}
   - component: {fileID: 426358077}
   - component: {fileID: 426358080}
+  - component: {fileID: 426358081}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -7717,6 +7718,18 @@ MonoBehaviour:
   m_CameraActivatedEvent:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &426358081
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 426358076}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a57aca8571831c4d8fd6e91de73540e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &496445095
 GameObject:
   m_ObjectHideFlags: 0
@@ -363043,6 +363056,10 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 426358078}
+    - target: {fileID: 4473812115260806279, guid: da1c4a6df32c49647b4cbfa83ffd6193, type: 3}
+      propertyPath: m_MatchWidthOrHeight
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4473812115260806297, guid: da1c4a6df32c49647b4cbfa83ffd6193, type: 3}
       propertyPath: m_Name
       value: Canvas UI
