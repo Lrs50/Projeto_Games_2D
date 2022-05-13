@@ -16780,6 +16780,88 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a57aca8571831c4d8fd6e91de73540e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!1001 &135104626
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 853295083}
+    m_Modifications:
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.npcName
+      value: Acir
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.data[1]
+      value: "N\xE3o existir n\xE3o significa n\xE3o sofrer..."
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.data[2]
+      value: presas afiadas...
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.data[3]
+      value: "grande queixada carn\xEDvora..."
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649518, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_Name
+      value: Sign (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_RootOrder
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -7.43
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 102.45
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 74.17902
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+--- !u!4 &135104627 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+  m_PrefabInstance: {fileID: 135104626}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &202572588
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -16943,6 +17025,84 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 354400343761008059, guid: d6fd2828d3091614cb23816e158b26e1, type: 3}
   m_PrefabInstance: {fileID: 244440353}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &251471259
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 853295083}
+    m_Modifications:
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.data[1]
+      value: Senhores e predadores das colinas e das montanhas!!!
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.data[2]
+      value: "grande queixada carn\xEDvora..."
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.data[3]
+      value: "grande queixada carn\xEDvora..."
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649518, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_Name
+      value: Sign (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_RootOrder
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 8.78
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -11.68
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 74.17902
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+--- !u!4 &251471260 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+  m_PrefabInstance: {fileID: 251471259}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &271241960
 GameObject:
@@ -216304,6 +216464,88 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!1001 &656901673
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 853295083}
+    m_Modifications:
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.npcName
+      value: Acir
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.data[1]
+      value: Por ela...
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.data[2]
+      value: presas afiadas...
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.data[3]
+      value: "grande queixada carn\xEDvora..."
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649518, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_Name
+      value: Sign (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_RootOrder
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 11.54
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 44.84
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 74.17902
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+--- !u!4 &656901674 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+  m_PrefabInstance: {fileID: 656901673}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &657939448
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -227482,6 +227724,84 @@ Transform:
   m_Father: {fileID: 812606991}
   m_RootOrder: 6
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &760608845
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 853295083}
+    m_Modifications:
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.size
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.data[1]
+      value: Criaturas vorazes...
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.data[2]
+      value: presas afiadas...
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.data[3]
+      value: "grande queixada carn\xEDvora..."
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649518, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_Name
+      value: Sign
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_RootOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 5.3053017
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.8236847
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 74.17902
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+--- !u!4 &760608846 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+  m_PrefabInstance: {fileID: 760608845}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &812606989
 GameObject:
   m_ObjectHideFlags: 0
@@ -227704,6 +228024,44 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3103697094181776861, guid: d4602a131b1ee0c4fa6d000f0a5bfbd2, type: 3}
   m_PrefabInstance: {fileID: 826466662}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &853295082
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 853295083}
+  m_Layer: 0
+  m_Name: Placas
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &853295083
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 853295082}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 38.384026, y: -26.236685, z: -74.17902}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 760608846}
+  - {fileID: 251471260}
+  - {fileID: 1772710426}
+  - {fileID: 656901674}
+  - {fileID: 1305674703}
+  - {fileID: 135104627}
+  - {fileID: 1448647753}
+  - {fileID: 1502050856}
+  m_Father: {fileID: 0}
+  m_RootOrder: 8
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &905799619
 GameObject:
   m_ObjectHideFlags: 0
@@ -243489,6 +243847,88 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6822719788004892926, guid: e737239d61318644fb0faaa726769c19, type: 3}
   m_PrefabInstance: {fileID: 1180091081}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1305674702
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 853295083}
+    m_Modifications:
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.npcName
+      value: Acir
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.data[1]
+      value: Colocarei o mundo no escuro pela verdade...
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.data[2]
+      value: presas afiadas...
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.data[3]
+      value: "grande queixada carn\xEDvora..."
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649518, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_Name
+      value: Sign (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_RootOrder
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -28.37
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 144.95
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 74.17902
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+--- !u!4 &1305674703 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+  m_PrefabInstance: {fileID: 1305674702}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1305729338
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -245211,6 +245651,88 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!1001 &1448647752
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 853295083}
+    m_Modifications:
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.npcName
+      value: Ruinas
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.data[1]
+      value: "Em busca da sua pr\xF3xima refei\xE7\xE3o ele vaga..."
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.data[2]
+      value: presas afiadas...
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.data[3]
+      value: "grande queixada carn\xEDvora..."
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649518, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_Name
+      value: Sign (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_RootOrder
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -15.94
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 88.84
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 74.17902
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+--- !u!4 &1448647753 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+  m_PrefabInstance: {fileID: 1448647752}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1455508970
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -245382,6 +245904,88 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 4
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1502050855
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 853295083}
+    m_Modifications:
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.npcName
+      value: Ruinas
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.data[1]
+      value: Ele era alvo de inveja.. pela sua beleza...
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.data[2]
+      value: Ele cantava... e por isso teve que fugir...
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.data[3]
+      value: "grande queixada carn\xEDvora..."
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649518, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_Name
+      value: Sign (7)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_RootOrder
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 28.74
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 79.55
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 74.17902
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+--- !u!4 &1502050856 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+  m_PrefabInstance: {fileID: 1502050855}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1517687134
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -246246,6 +246850,76 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 8090540615154657920, guid: cf845b3b798b94f4892c4fa289ce1d3b, type: 3}
   m_PrefabInstance: {fileID: 1680887779}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1772710425
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 853295083}
+    m_Modifications:
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.npcName
+      value: Acir
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.data[1]
+      value: "N\xE3o existir n\xE3o significa n\xE3o sofrer..."
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649518, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_Name
+      value: Sign (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_RootOrder
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -54.23
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 20.03
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+--- !u!4 &1772710426 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+  m_PrefabInstance: {fileID: 1772710425}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &1796953084
 GameObject:
