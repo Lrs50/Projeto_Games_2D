@@ -7623,7 +7623,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 372034512}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 7.387502, y: 5.068479, z: -70.81903}
+  m_LocalPosition: {x: 7.387502, y: 5.068479, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children:
   - {fileID: 1249801772}
@@ -8036,11 +8036,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: dialogue.sentences.Array.size
-      value: 3
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.data[0]
+      value: "Usando a tecla de [espa\xE7o] o pequeno Acir consegue..."
       objectReference: {fileID: 0}
     - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: dialogue.sentences.Array.data[1]
-      value: "Usando a tecla de [espa\xE7o] o pequeno Acir consegue..."
+      value: "se mover \rrapidamente para a dire\xE7\xE3o que ele est\xE1 andando."
       objectReference: {fileID: 0}
     - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: dialogue.sentences.Array.data[2]
@@ -102702,23 +102706,27 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: dialogue.sentences.Array.size
-      value: 6
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
-      propertyPath: dialogue.sentences.Array.data[1]
+      propertyPath: dialogue.sentences.Array.data[0]
       value: Frio...
       objectReference: {fileID: 0}
     - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
-      propertyPath: dialogue.sentences.Array.data[2]
+      propertyPath: dialogue.sentences.Array.data[1]
       value: "Solid\xE3o..\n"
       objectReference: {fileID: 0}
     - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
-      propertyPath: dialogue.sentences.Array.data[3]
+      propertyPath: dialogue.sentences.Array.data[2]
       value: Fome...
       objectReference: {fileID: 0}
     - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
-      propertyPath: dialogue.sentences.Array.data[4]
+      propertyPath: dialogue.sentences.Array.data[3]
       value: "Ang\xFAstia..."
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.data[4]
+      value: Quem sou eu???
       objectReference: {fileID: 0}
     - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: dialogue.sentences.Array.data[5]
@@ -108605,11 +108613,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: dialogue.sentences.Array.size
-      value: 3
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.data[0]
+      value: "Bem vindo a Yb\xFD-Moko\u0129"
       objectReference: {fileID: 0}
     - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: dialogue.sentences.Array.data[1]
-      value: "Bem vindo a Yb\xFD-Moko\u0129"
+      value: O personagem consegue se mover usando as teclas [W][A][S][D]
       objectReference: {fileID: 0}
     - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: dialogue.sentences.Array.data[2]
@@ -234577,15 +234589,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: dialogue.sentences.Array.size
-      value: 4
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
-      propertyPath: dialogue.sentences.Array.data[1]
+      propertyPath: dialogue.sentences.Array.data[0]
       value: "Ou\xE7o o choro dela..."
       objectReference: {fileID: 0}
     - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
-      propertyPath: dialogue.sentences.Array.data[2]
+      propertyPath: dialogue.sentences.Array.data[1]
       value: Voz conhecida...
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.data[2]
+      value: Sentimentos em comum....
       objectReference: {fileID: 0}
     - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: dialogue.sentences.Array.data[3]
@@ -234601,11 +234617,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 29.869272
+      value: 30.14
       objectReference: {fileID: 0}
     - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 23.888414
+      value: 23.41
       objectReference: {fileID: 0}
     - target: {fileID: 6295972289271649519, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: m_LocalPosition.z
