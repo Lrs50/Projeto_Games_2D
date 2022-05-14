@@ -787693,20 +787693,24 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: dialogue.sentences.Array.size
-      value: 4
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
-      propertyPath: dialogue.sentences.Array.data[1]
+      propertyPath: dialogue.sentences.Array.data[0]
       value: "Durante as suas diferentes aventuras voc\xEA ir\xE1 se deparar com..."
       objectReference: {fileID: 0}
     - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
-      propertyPath: dialogue.sentences.Array.data[2]
+      propertyPath: dialogue.sentences.Array.data[1]
       value: "diferentes oponentes, a parte bloqueada do mapa apenas ir\xE1..."
       objectReference: {fileID: 0}
     - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
-      propertyPath: dialogue.sentences.Array.data[3]
+      propertyPath: dialogue.sentences.Array.data[2]
       value: "ficar dispon\xEDvel ap\xF3s todos os inimigos daquela regi\xE3o terem
         sido absorvidos."
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.data[3]
+      value: "##N\xE3o escreva aqui##"
       objectReference: {fileID: 0}
     - target: {fileID: 6295972289271649518, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: m_Name
