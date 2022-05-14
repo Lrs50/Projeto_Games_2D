@@ -7534,6 +7534,10 @@ PrefabInstance:
       propertyPath: dialogue.sentences.Array.data[5]
       value: "##N\xE3o escreva aqui##"
       objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649488, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6295972289271649518, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: m_Name
       value: Monologo
@@ -8074,6 +8078,10 @@ PrefabInstance:
     - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: dialogue.sentences.Array.data[3]
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649488, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6295972289271649518, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: m_Name
@@ -108631,6 +108639,10 @@ PrefabInstance:
     - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: dialogue.sentences.Array.data[2]
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649488, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6295972289271649518, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: m_Name
@@ -234613,6 +234625,10 @@ PrefabInstance:
       propertyPath: dialogue.sentences.Array.data[2]
       value: '###nao escreeva aqui###'
       objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649488, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6295972289271649518, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: m_Name
       value: Bem Vindo
@@ -234881,6 +234897,10 @@ PrefabInstance:
     - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: dialogue.sentences.Array.data[2]
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649488, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6295972289271649518, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: m_Name

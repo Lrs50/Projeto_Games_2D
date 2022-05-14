@@ -216335,6 +216335,10 @@ PrefabInstance:
       propertyPath: dialogue.sentences.Array.data[2]
       value: "##N\xE3o escreva aqui##"
       objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649488, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6295972289271649518, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: m_Name
       value: Sign
@@ -216413,6 +216417,10 @@ PrefabInstance:
       propertyPath: dialogue.sentences.Array.data[1]
       value: "##N\xE3o escreva aqui##"
       objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649488, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6295972289271649518, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: m_Name
       value: Sign
@@ -216490,6 +216498,10 @@ PrefabInstance:
     - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: dialogue.sentences.Array.data[1]
       value: "##N\xE3o escreva aqui##"
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649488, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6295972289271649518, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: m_Name
@@ -217619,6 +217631,10 @@ PrefabInstance:
     - target: {fileID: 2083357759771253681, guid: da1c4a6df32c49647b4cbfa83ffd6193, type: 3}
       propertyPath: m_SizeDelta.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3487221107613574177, guid: da1c4a6df32c49647b4cbfa83ffd6193, type: 3}
+      propertyPath: m_Text
+      value: '[E] Interagir'
       objectReference: {fileID: 0}
     - target: {fileID: 4473812115260806277, guid: da1c4a6df32c49647b4cbfa83ffd6193, type: 3}
       propertyPath: m_Pivot.x
@@ -228663,6 +228679,10 @@ PrefabInstance:
     - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: dialogue.sentences.Array.data[3]
       value: "##N\xE3o escreva aqui##"
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649488, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6295972289271649518, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: m_Name
@@ -245692,6 +245712,10 @@ PrefabInstance:
       propertyPath: dialogue.sentences.Array.data[1]
       value: "##N\xE3o escreva aqui##"
       objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649488, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6295972289271649518, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: m_Name
       value: Sign
@@ -247804,6 +247828,10 @@ PrefabInstance:
       propertyPath: dialogue.sentences.Array.data[1]
       value: "##N\xE3o escreva aqui##"
       objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649488, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6295972289271649518, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: m_Name
       value: Sign
@@ -249423,6 +249451,10 @@ PrefabInstance:
     - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: dialogue.sentences.Array.data[2]
       value: "##N\xE3o escreva aqui##"
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649488, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6295972289271649518, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: m_Name
@@ -252358,6 +252390,10 @@ PrefabInstance:
     - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: dialogue.sentences.Array.data[1]
       value: "##N\xE3o escreva aqui##"
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649488, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6295972289271649518, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: m_Name
