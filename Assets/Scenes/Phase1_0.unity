@@ -1950,6 +1950,10 @@ PrefabInstance:
       propertyPath: dialogue.sentences.Array.data[1]
       value: "##N\xE3o escreva aqui##"
       objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649488, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6295972289271649518, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: m_Name
       value: Sign (4)
@@ -2186,7 +2190,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8090540615154657920, guid: cf845b3b798b94f4892c4fa289ce1d3b, type: 3}
       propertyPath: m_RootOrder
-      value: 6
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 8090540615154657920, guid: cf845b3b798b94f4892c4fa289ce1d3b, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2330,7 +2334,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 831446975585609896, guid: 0fbdb0bf890b19248bf449a3674f6904, type: 3}
       propertyPath: m_RootOrder
-      value: 5
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 831446975585609896, guid: 0fbdb0bf890b19248bf449a3674f6904, type: 3}
       propertyPath: m_AnchorMax.x
@@ -307693,6 +307697,10 @@ PrefabInstance:
       propertyPath: dialogue.sentences.Array.data[2]
       value: "##N\xE3o escreva aqui##"
       objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649488, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6295972289271649518, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: m_Name
       value: Sign (5)
@@ -307765,7 +307773,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8090540615154657920, guid: cf845b3b798b94f4892c4fa289ce1d3b, type: 3}
       propertyPath: m_RootOrder
-      value: 3
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 8090540615154657920, guid: cf845b3b798b94f4892c4fa289ce1d3b, type: 3}
       propertyPath: m_LocalPosition.x
@@ -309911,6 +309919,10 @@ PrefabInstance:
       propertyPath: dialogue.sentences.Array.data[2]
       value: "##N\xE3o escreva aqui##"
       objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649488, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6295972289271649518, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: m_Name
       value: Sign (2)
@@ -310018,7 +310030,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8090540615154657920, guid: cf845b3b798b94f4892c4fa289ce1d3b, type: 3}
       propertyPath: m_RootOrder
-      value: 4
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 8090540615154657920, guid: cf845b3b798b94f4892c4fa289ce1d3b, type: 3}
       propertyPath: m_LocalPosition.x
@@ -321154,7 +321166,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 4
+  m_RootOrder: 5
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &544397030
 MonoBehaviour:
@@ -723689,6 +723701,10 @@ PrefabInstance:
       propertyPath: dialogue.sentences.Array.data[2]
       value: "##N\xE3o escreva aqui##"
       objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649488, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6295972289271649518, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: m_Name
       value: Sign
@@ -723956,6 +723972,10 @@ PrefabInstance:
     - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: dialogue.sentences.Array.data[2]
       value: "##N\xE3o escreva aqui##"
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649488, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6295972289271649518, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: m_Name
@@ -748103,7 +748123,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8090540615154657920, guid: cf845b3b798b94f4892c4fa289ce1d3b, type: 3}
       propertyPath: m_RootOrder
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8090540615154657920, guid: cf845b3b798b94f4892c4fa289ce1d3b, type: 3}
       propertyPath: m_LocalPosition.x
@@ -761537,7 +761557,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6822719788004892926, guid: e737239d61318644fb0faaa726769c19, type: 3}
       propertyPath: m_RootOrder
-      value: 5
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 6822719788004892926, guid: e737239d61318644fb0faaa726769c19, type: 3}
       propertyPath: m_LocalPosition.x
@@ -762604,6 +762624,10 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 1584299053}
     m_Modifications:
+    - target: {fileID: 6295972289271649488, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6295972289271649518, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: m_Name
       value: Sign
@@ -781337,7 +781361,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8090540615154657920, guid: cf845b3b798b94f4892c4fa289ce1d3b, type: 3}
       propertyPath: m_RootOrder
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8090540615154657920, guid: cf845b3b798b94f4892c4fa289ce1d3b, type: 3}
       propertyPath: m_LocalPosition.x
@@ -789166,6 +789190,10 @@ PrefabInstance:
       propertyPath: dialogue.sentences.Array.data[2]
       value: "##N\xE3o escreva aqui##"
       objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649488, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6295972289271649518, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: m_Name
       value: Sign (9)
@@ -789333,6 +789361,10 @@ PrefabInstance:
     - target: {fileID: 2083357759771253681, guid: da1c4a6df32c49647b4cbfa83ffd6193, type: 3}
       propertyPath: m_SizeDelta.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3487221107613574177, guid: da1c4a6df32c49647b4cbfa83ffd6193, type: 3}
+      propertyPath: m_Text
+      value: '[E] Interagir'
       objectReference: {fileID: 0}
     - target: {fileID: 4473812115260806277, guid: da1c4a6df32c49647b4cbfa83ffd6193, type: 3}
       propertyPath: m_Pivot.x
@@ -789575,7 +789607,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6822719788004892926, guid: e737239d61318644fb0faaa726769c19, type: 3}
       propertyPath: m_RootOrder
-      value: 8
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 6822719788004892926, guid: e737239d61318644fb0faaa726769c19, type: 3}
       propertyPath: m_LocalPosition.x
@@ -789637,20 +789669,28 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: dialogue.sentences.Array.size
-      value: 4
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
-      propertyPath: dialogue.sentences.Array.data[1]
+      propertyPath: dialogue.sentences.Array.data[0]
       value: "Durante as suas diferentes aventuras voc\xEA ir\xE1 se deparar com..."
       objectReference: {fileID: 0}
     - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
-      propertyPath: dialogue.sentences.Array.data[2]
+      propertyPath: dialogue.sentences.Array.data[1]
       value: "diferentes oponentes, a parte bloqueada do mapa apenas ir\xE1..."
       objectReference: {fileID: 0}
     - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
-      propertyPath: dialogue.sentences.Array.data[3]
+      propertyPath: dialogue.sentences.Array.data[2]
       value: "ficar dispon\xEDvel ap\xF3s todos os inimigos daquela regi\xE3o terem
         sido absorvidos."
+      objectReference: {fileID: 0}
+    - target: {fileID: 1377523745, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: dialogue.sentences.Array.data[3]
+      value: "##N\xE3o escreva aqui##"
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295972289271649488, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6295972289271649518, guid: 47d0033bad4084e418d0b6221ec138e3, type: 3}
       propertyPath: m_Name
@@ -789892,7 +789932,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8090540615154657920, guid: cf845b3b798b94f4892c4fa289ce1d3b, type: 3}
       propertyPath: m_RootOrder
-      value: 7
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 8090540615154657920, guid: cf845b3b798b94f4892c4fa289ce1d3b, type: 3}
       propertyPath: m_LocalPosition.x
